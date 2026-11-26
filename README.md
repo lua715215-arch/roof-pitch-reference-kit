@@ -28,4 +28,6 @@ For an interactive calculator and related guides, see [Roof Pitch Tool](https://
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+The pitch-factor table, field measurement record, birdsmouth layout checklist, and explanatory text are available under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Credit **Roof Pitch Tool**, link to this kit and the license, and indicate any changes.
+
+The materials are also available under the existing [MIT License](LICENSE).
