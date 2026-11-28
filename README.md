@@ -2,9 +2,25 @@
 
 A compact, reusable reference for roof-pitch geometry. It provides transparent formulas, a machine-readable pitch table, and a field checklist for recording a pitch before using it in a material or rafter calculation.
 
+## Run the calculator
+
+Python 3 is the only requirement. The command accepts rise and horizontal run in the same unit, plus an optional horizontal area:
+
+```bash
+python roof_pitch.py --rise 6 --run 12 --area 1000
+```
+
+It prints the normalized X:12 pitch, angle, slope percentage, slope multiplier, and sloped area as JSON. Run the included tests with:
+
+```bash
+python -m unittest discover -s tests
+```
+
 ## What is included
 
 - `data/pitch-factors.csv` — common X:12 pitches, their angle in degrees, grade percentage, and slope multiplier.
+- `roof_pitch.py` — dependency-free command-line calculator for rise, run, angle, percentage, multiplier, and area.
+- `tests/test_roof_pitch.py` — reproducible checks for a 6:12 example and invalid input.
 - `docs/measurement-record.md` — a field record for rise, horizontal run, units, reference edge, and repeated checks.
 - `docs/birdsmouth-layout-checklist.md` — a non-structural layout checklist that keeps vertical heel measurements separate from perpendicular notch depth.
 
